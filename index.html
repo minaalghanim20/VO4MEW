@@ -256,6 +256,58 @@ table.dt tr.total td{background:#f0f0f0;font-weight:700;font-size:9.4pt}
   table.entry td.cu{min-width:150px}
   .arch-tools input[type=text]{max-width:none;width:100%}
 }
+
+/* ---------- the printed VO: his 3.0 "VO Print" sheet ---------- */
+.vfwrap{padding:0}
+table.vf{width:100%;border-collapse:collapse;table-layout:fixed;font-family:"Segoe UI",Calibri,Arial,sans-serif;color:#000}
+table.vf td{border:0;padding:0 1.1mm;height:6mm;font-size:7.8pt;vertical-align:middle;line-height:1.15}
+table.vf td.bd{border:1px solid #000}
+table.vf td.c{text-align:center}
+table.vf td.gapc{border:0;padding:0}
+table.vf tr.sp td{height:3mm}
+table.vf tr.sp2 td{height:4mm}
+table.vf td.co{border:1px solid #000;text-align:center;font-weight:700;font-size:15pt;height:9.2mm}
+table.vf tr.hdr td{height:15mm}
+table.vf td.eng{text-align:center;font-weight:700;font-size:9.4pt;border-bottom:3px double #000;vertical-align:bottom;padding-bottom:2mm}
+table.vf td.logo{background-image:url(data:image/jpeg;base64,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);background-repeat:no-repeat;background-position:center center;background-size:13mm 13mm}
+table.vf td.vohline{font-weight:700;font-size:10.4pt;vertical-align:bottom;border-bottom:1px solid #000;padding-bottom:1mm}
+table.vf td.qtrow{text-align:center;vertical-align:top;padding-top:1.2mm;height:6mm}
+table.vf td.qtrow .qtbox{font-size:7.4pt;font-weight:700;border-top:1px solid #000;border-bottom:1px solid #000;display:inline-block;padding:.3mm 1.6mm;min-width:24mm}
+table.vf td.kd{padding:0;border:0;vertical-align:top}
+table.vf table.kdt{width:100%;border-collapse:collapse}
+table.vf table.kdt th{border:1px solid #000;background:#DEEBF7;font-size:8.4pt;font-weight:700;padding:.5mm 1mm}
+table.vf table.kdt td{border:1px solid #000;font-size:8pt;padding:.4mm 1mm;height:4.3mm}
+table.vf table.kdt td.n{text-align:right;font-weight:700}
+table.vf td.cnum{text-align:center;font-weight:700;font-size:9.6pt}
+table.vf td.creq{text-align:center;font-weight:700;font-size:8.6pt}
+table.vf td.ar{text-align:right;font-weight:700;font-size:8.4pt;direction:rtl;white-space:nowrap}
+table.vf td.band{text-align:center;font-weight:700;font-size:10pt;background:#DEEBF7;border:1px solid #000;height:6mm}
+table.vf td.band.grey{background:#DBDBDB}
+table.vf td.hd{text-align:center;font-weight:700;font-size:9pt;background:#DEEBF7;height:6mm}
+table.vf td.hd.grey{background:#DBDBDB}
+table.vf td.plabel{background:#DEEBF7;font-weight:700;font-size:7.8pt}
+table.vf td.plabel.grey{background:#DBDBDB}
+table.vf td.pval{font-weight:700;font-size:7.8pt}
+table.vf td.orange{background:#F8CBAD;font-weight:700;font-size:8.6pt}
+table.vf td.cur{text-align:center;font-weight:700;font-size:7.6pt;direction:ltr;padding:0;white-space:nowrap}
+table.vf td.kdbox{text-align:center;font-weight:700;font-size:8.4pt}
+table.vf td.arabic-total{text-align:right;font-weight:700;font-size:8.2pt;direction:rtl;border:0}
+table.vf td.words{text-align:center;font-size:6.9pt;border:0;height:5.6mm;white-space:nowrap;overflow:hidden}
+table.vf tr.sign td{height:7.6mm;border:0}
+table.vf tr.sign td.signline{border-bottom:1px dotted #000}
+table.vf td.signlab{text-align:right;font-weight:700;font-size:8.2pt;direction:rtl}
+
+@media print{
+  @page{size:A4 portrait;margin:8mm}
+  html,body{background:#fff !important}
+  #doc-wrap,body.preview #doc-wrap{display:block !important;position:static !important;background:#fff !important;padding:0 !important;overflow:visible !important}
+  body.preview .doc,body .doc{max-width:none;margin:0;padding:0;box-shadow:none;border-radius:0;background:#fff}
+  table.vf td{height:4.55mm}
+  table.vf td.co{height:8.6mm}
+  table.vf tr.sign td,table.vf td.signline{height:6.2mm}
+  table.vf td.band{height:4.9mm}
+  table.vf td.hd{height:4.7mm}
+}
 </style>
 </head>
 <body>
@@ -639,6 +691,7 @@ table.dt tr.total td{background:#f0f0f0;font-weight:700;font-size:9.4pt}
 <script>/* VO tool - UI */
 (function () {
   'use strict';
+  var VO_LOGO = 'data:image/jpeg;base64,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';
   var CAT = window.__CAT__;
   var core = window.VOCore;
   var UNIT_BY = {}, EXTRA_BY = {};
@@ -671,6 +724,13 @@ table.dt tr.total td{background:#f0f0f0;font-weight:700;font-size:9.4pt}
     if (!iso) return '';
     var p = String(iso).split('-');
     return p.length === 3 ? p[2] + '/' + p[1] + '/' + p[0] : iso;
+  }
+  function money(v) {
+    var n = Math.round((+v || 0) * 1000) / 1000;
+    var t = n.toFixed(3).replace(/0+$/, '').replace(/\.$/, '');
+    var parts = t.split('.');
+    parts[0] = parts[0].replace(/\B(?=(\d{3})+(?!\d))/g, ',');
+    return parts.join('.');
   }
   function store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function read(k) { try { var s = localStorage.getItem(k); return s ? JSON.parse(s) : null; } catch (e) { return null; } }
@@ -923,7 +983,7 @@ table.dt tr.total td{background:#f0f0f0;font-weight:700;font-size:9.4pt}
         '<td class="num amt">' + core.fmtKD(x.amount) + '</td></tr>';
     });
     if (r.hasExtras) {
-      rows += '<tr><td>Extra items</td><td class="num">—</td><td class="num">—</td><td class="num amt">' + core.fmtKD(r.extras.delta) + '</td></tr>';
+      rows += '<tr><td>Extra items</td><td class="num">—</td><td class="num">—</td><td class="num amt">' + money(r.extras.delta) + '</td></tr>';
     }
     if (!rows) rows = '<tr><td colspan="4" class="empty">Add a unit change or an extra item to see the amount.</td></tr>';
 
@@ -941,95 +1001,175 @@ table.dt tr.total td{background:#f0f0f0;font-weight:700;font-size:9.4pt}
     $('#tot-warn').hidden = !w;
   }
 
-  function docTableUnits(vo) {
-    var rows = vo.units.filter(function (u) { return u.from || u.to; });
-    if (!rows.length) return '';
-    var body = rows.map(function (u) {
-      var f = UNIT_BY[u.from], t = UNIT_BY[u.to];
-      return '<tr>' +
-        '<td>' + esc(u.from || '') + '</td><td class="c">' + esc(u.floor || '') + '</td>' +
-        '<td class="c">' + (u.from ? core.fmtNum(u.fromQty, 0) : '') + '</td>' +
-        '<td class="c">' + (f && f.sap ? f.sap : '') + '</td>' +
-        '<td class="sep">' + esc(u.to || '') + '</td><td class="c">' + esc(u.floor || '') + '</td>' +
-        '<td class="c">' + (u.to ? core.fmtNum(u.toQty, 0) : '') + '</td>' +
-        '<td class="c">' + (t && t.sap ? t.sap : '') + '</td></tr>';
-    }).join('');
-    return '<h3><span>1</span> Unit Change</h3>' +
-      '<table class="dt"><thead><tr><th colspan="4" class="grp">From</th><th colspan="4" class="grp sep">To</th></tr>' +
-      '<tr><th>Unit</th><th class="c">Floor</th><th class="c">QTY</th><th class="c">SAP</th>' +
-      '<th class="sep">Unit</th><th class="c">Floor</th><th class="c">QTY</th><th class="c">SAP</th></tr></thead>' +
-      '<tbody>' + body + '</tbody></table>';
-  }
-
-  function docTableExtras(vo) {
-    var rows = vo.extras.filter(function (e) { return e.from || e.to; });
-    if (!rows.length) return '';
-    var body = rows.map(function (e) {
-      var f = EXTRA_BY[e.from], t = EXTRA_BY[e.to];
-      return '<tr>' +
-        '<td>' + esc(e.from || '') + '</td>' +
-        '<td class="c">' + (e.from ? core.fmtNum(e.fromQty, 0) : '') + '</td>' +
-        '<td class="c">' + (f && f.unit ? esc(f.unit) : '') + '</td>' +
-        '<td class="c">' + (f && f.code ? f.code : '') + '</td>' +
-        '<td class="sep">' + esc(e.to || '') + '</td>' +
-        '<td class="c">' + (e.to ? core.fmtNum(e.toQty, 0) : '') + '</td>' +
-        '<td class="c">' + (t && t.unit ? esc(t.unit) : '') + '</td>' +
-        '<td class="c">' + (t && t.code ? t.code : '') + '</td></tr>';
-    }).join('');
-    return '<h3><span>2</span> Extra Items Change</h3>' +
-      '<table class="dt"><thead><tr><th colspan="4" class="grp">From</th><th colspan="4" class="grp sep">To</th></tr>' +
-      '<tr><th>Extra Item</th><th class="c">QTY</th><th class="c">Unit</th><th class="c">SAP</th>' +
-      '<th class="sep">Extra Item</th><th class="c">QTY</th><th class="c">Unit</th><th class="c">SAP</th></tr></thead>' +
-      '<tbody>' + body + '</tbody></table>';
-  }
-
-  function docTablePrice(r) {
-    var rows = '';
-    core.BRANDS.forEach(function (b) {
-      var x = r.brands[b.key];
-      if (Math.abs(x.hpFrom) < 1e-9 && Math.abs(x.hpTo) < 1e-9) return;
-      rows += '<tr><td>' + esc(x.label) + '</td><td class="c">' + (x.dhp > 0 ? '+' : '') + core.fmtHP(x.dhp) + '</td>' +
-        '<td class="c">' + (x.rate ? core.fmtNum(x.rate, 3) : '—') + '</td>' +
-        '<td class="n">' + core.fmtKD(x.amount) + '</td></tr>';
-    });
-    if (r.hasExtras) rows += '<tr><td>Extra items</td><td class="c">—</td><td class="c">—</td><td class="n">' + core.fmtKD(r.extras.delta) + '</td></tr>';
-    if (!rows) rows = '<tr><td colspan="4" class="c">—</td></tr>';
-    return '<h3><span>3</span> Variation Price</h3>' +
-      '<table class="dt"><thead><tr><th>Brand</th><th class="c">Δ HP</th><th class="c">Contract KD/HP</th><th class="n">Amount (KD)</th></tr></thead>' +
-      '<tbody>' + rows +
-      '<tr class="total"><td colspan="3">Total Variation Order Amount</td><td class="n">' + core.fmtKD(r.total) + '</td></tr>' +
-      '</tbody></table>';
-  }
-
+  /* ---------- the printed VO: his 3.0 "VO Print" sheet, rebuilt for A4 ---------- */
   function renderDoc(vo, r) {
-    var h = vo.header;
+    var h = vo.header || {};
+    var unitBy = {}, extraBy = {};
+    CAT.units.forEach(function (u) { unitBy[u.model] = u; });
+    CAT.extras.forEach(function (e) { extraBy[e.item] = e; });
+    function q(v) { return v === '' || v === null || v === undefined ? '' : core.fmtNum(v, 0); }
+    function rate(v) { return v === '' || v === null || v === undefined ? '' : core.fmtNum(v, 3); }
+    function bd(k) { return r.brands[k] || { rate: '', amount: 0 }; }
+
+    var usedU = (vo.units || []).filter(function (u) { return u.from || u.to; });
+    var unitRows = '';
+    for (var i = 0; i < 15; i++) {
+      var u = usedU[i] || {};
+      var f = u.from ? unitBy[u.from] : null, t = u.to ? unitBy[u.to] : null;
+      unitRows += '<tr>' +
+        '<td class="bd">' + esc(u.from || '') + '</td>' +
+        '<td class="bd c" colspan="2">' + esc(u.floor || '') + '</td>' +
+        '<td class="bd c">' + (u.from ? q(u.fromQty) : '') + '</td>' +
+        '<td class="bd c">' + (f && f.sap ? f.sap : '') + '</td>' +
+        '<td class="gapc"></td>' +
+        '<td class="bd">' + esc(u.to || '') + '</td>' +
+        '<td class="bd c" colspan="2">' + esc(u.floor || '') + '</td>' +
+        '<td class="bd c">' + (u.to ? q(u.toQty) : '') + '</td>' +
+        '<td class="bd c">' + (t && t.sap ? t.sap : '') + '</td>' +
+        '</tr>';
+    }
+    var usedE = (vo.extras || []).filter(function (e) { return e.from || e.to; });
+    var extraRows = '';
+    for (var j = 0; j < 4; j++) {
+      var e = usedE[j] || {};
+      var fe = e.from ? extraBy[e.from] : null, te = e.to ? extraBy[e.to] : null;
+      extraRows += '<tr>' +
+        '<td class="bd c" colspan="2">' + esc(e.from || '') + '</td>' +
+        '<td class="bd c">' + (e.from ? q(e.fromQty) : '') + '</td>' +
+        '<td class="bd c">' + (fe && fe.unit ? esc(fe.unit) : '') + '</td>' +
+        '<td class="bd c">' + (fe && fe.code ? fe.code : '') + '</td>' +
+        '<td class="gapc"></td>' +
+        '<td class="bd c" colspan="2">' + esc(e.to || '') + '</td>' +
+        '<td class="bd c">' + (e.to ? q(e.toQty) : '') + '</td>' +
+        '<td class="bd c">' + (te && te.unit ? esc(te.unit) : '') + '</td>' +
+        '<td class="bd c">' + (te && te.code ? te.code : '') + '</td>' +
+        '</tr>';
+    }
+
     var html =
-      '<div class="doc">' +
-      '<div class="doc-head">' +
-        '<div class="doc-title">Variation Order</div>' +
-        '<div class="doc-meta"><div>VO No: <b>' + esc(h.voNo || '—') + '</b></div><div>Date: <b>' + esc(dmy(h.date)) + '</b></div></div>' +
-      '</div>' +
-      '<table class="doc-fields"><tr>' +
-        '<td><span>Number</span><b>' + esc(h.number || '—') + '</b></td>' +
-        '<td><span>Requester</span><b>' + esc(h.requester || '—') + '</b></td>' +
-        '<td><span>Project / Site</span><b>' + esc(h.project || '—') + '</b></td>' +
-      '</tr><tr>' +
-        '<td><span>Engineer</span><b>' + esc(h.engineer || '—') + '</b></td>' +
-        '<td><span>Items</span><b>' + (vo.units.filter(function (u) { return u.from || u.to; }).length + vo.extras.filter(function (e) { return e.from || e.to; }).length) + '</b></td>' +
-        '<td><span>Amount</span><b>KD ' + core.fmtKD(r.total) + '</b></td>' +
-      '</tr></table>' +
-      '<div class="doc-ar" dir="rtl">' +
-        '<p>الإشارة إلى عقد التكييف رقم : <b>' + esc(h.number || '—') + '</b></p>' +
-        '<p>وبناءً على طلب السيد / <b>' + esc(h.requester || '—') + '</b></p>' +
-        '<p>فسوف يتم إجراء التغييرات التالية على العقد :-</p>' +
-      '</div>' +
-      docTableUnits(vo) + docTableExtras(vo) + docTablePrice(r) +
-      '<div class="doc-words" dir="rtl">' + esc(core.arAmount(r.total)) + '</div>' +
-      '<div class="doc-sign">' +
-        '<div class="sg"><div class="sg-row"><span>اسم المالك :</span><i></i></div><div class="sg-row"><span>التوقيع :</span><i></i></div><div class="sg-row"><span>التاريخ :</span><i></i></div></div>' +
-        '<div class="sg"><div class="sg-row"><span>اسم المهندس :</span><i></i></div><div class="sg-row"><span>التوقيع :</span><i></i></div><div class="sg-row"><span>التاريخ :</span><i></i></div></div>' +
-      '</div>' +
+      '<div class="doc vfwrap">' +
+      '<table class="vf">' +
+      '<colgroup>' +
+        '<col style="width:10.74%"><col style="width:9.39%"><col style="width:9.39%">' +
+        '<col style="width:9.39%"><col style="width:9.39%"><col style="width:3.4%">' +
+        '<col style="width:10.74%"><col style="width:9.39%"><col style="width:9.39%">' +
+        '<col style="width:9.39%"><col style="width:9.39%">' +
+      '</colgroup>' +
+
+      '<tr class="sp"><td colspan="11"></td></tr>' +
+      '<tr><td class="co" colspan="11">YUSUF A. ALGHANIM &amp; SONS WLL</td></tr>' +
+      '<tr class="sp2"><td colspan="11"></td></tr>' +
+
+      '<tr class="hdr">' +
+        '<td class="eng" colspan="4">ENGINEERING GROUP</td>' +
+        '<td class="logo" colspan="3"></td>' +
+        '<td class="vohline" colspan="4">Variation Order:</td>' +
+      '</tr>' +
+      '<tr>' +
+        '<td colspan="4"></td>' +
+        '<td class="qtrow" colspan="7"><span class="qtbox">QT No: <b>' + esc(h.voNo || '') + '</b></span></td>' +
+      '</tr>' +
+
+      '<tr class="sp"><td colspan="11"></td></tr>' +
+      '<tr>' +
+        '<td></td>' +
+        '<td class="kd" colspan="2" rowspan="4">' +
+          '<table class="kdt"><tr><th colspan="2">Contract KD/HP</th></tr>' +
+          '<tr><td>Alaska - DX</td><td class="n">' + rate(bd('alaska').rate) + '</td></tr>' +
+          '<tr><td>Coolex - DX</td><td class="n">' + rate(bd('coolex').rate) + '</td></tr>' +
+          '<tr><td>Midea - DX</td><td class="n">' + rate(bd('midea_dx').rate) + '</td></tr>' +
+          '<tr><td>Midea - VRF</td><td class="n">' + rate(bd('midea_vrf').rate) + '</td></tr>' +
+          '</table>' +
+        '</td>' +
+        '<td class="cnum" colspan="6">' + esc(h.number || '') + '</td>' +
+        '<td class="ar" colspan="2">الأشارة الى عقد التكييف رقم :</td>' +
+      '</tr>' +
+      '<tr>' +
+        '<td></td>' +
+        '<td class="creq" colspan="6">' + esc(h.requester || '') + '</td>' +
+        '<td class="ar" colspan="2">وبناء على طلب السيد /</td>' +
+      '</tr>' +
+      '<tr><td></td><td colspan="6"></td><td colspan="2"></td></tr>' +
+      '<tr>' +
+        '<td></td><td colspan="6"></td>' +
+        '<td class="ar" colspan="2">فسوف يتم اجراء التغييرات التالية على العقد :-</td>' +
+      '</tr>' +
+
+      '<tr class="sp"><td colspan="11"></td></tr>' +
+      '<tr>' +
+        '<td class="band" colspan="5">Unit Change From</td><td class="gapc"></td>' +
+        '<td class="band" colspan="5">To</td>' +
+      '</tr>' +
+      '<tr>' +
+        '<td class="hd bd">Unit</td><td class="hd bd c" colspan="2">Floor</td>' +
+        '<td class="hd bd c">QTY</td><td class="hd bd c">SAP</td><td class="gapc"></td>' +
+        '<td class="hd bd">Unit</td><td class="hd bd c" colspan="2">Floor</td>' +
+        '<td class="hd bd c">QTY</td><td class="hd bd c">SAP</td>' +
+      '</tr>' + unitRows +
+
+      '<tr class="sp"><td colspan="11"></td></tr>' +
+      '<tr>' +
+        '<td class="band grey" colspan="5">Extra Items Change From</td><td class="gapc"></td>' +
+        '<td class="band grey" colspan="5">To</td>' +
+      '</tr>' +
+      '<tr>' +
+        '<td class="hd grey bd c" colspan="2">Extra Items</td><td class="hd grey bd c">QTY</td>' +
+        '<td class="hd grey bd c">Unit</td><td class="hd grey bd c">SAP</td><td class="gapc"></td>' +
+        '<td class="hd grey bd c" colspan="2">Extra Items</td><td class="hd grey bd c">QTY</td>' +
+        '<td class="hd grey bd c">Unit</td><td class="hd grey bd c">SAP</td>' +
+      '</tr>' + extraRows +
+
+      '<tr class="sp"><td colspan="11"></td></tr>' +
+      '<tr>' +
+        '<td class="band" colspan="5">Unit Change - VO Price</td><td class="gapc"></td>' +
+        '<td class="band grey" colspan="5">Extra Items - VO Price</td>' +
+      '</tr>' +
+      '<tr>' +
+        '<td class="plabel bd">Alaska - DX</td><td class="pval bd c">' + money(bd('alaska').amount) + '</td>' +
+        '<td class="gapc"></td>' +
+        '<td class="plabel bd">MIDEA - DX</td><td class="pval bd c">' + money(bd('midea_dx').amount) + '</td>' +
+        '<td class="gapc"></td>' +
+        '<td class="plabel grey bd c" colspan="2">Extra Items</td><td class="gapc"></td>' +
+        '<td class="pval bd c" colspan="2">' + money(r.extras.delta) + '</td>' +
+      '</tr>' +
+      '<tr>' +
+        '<td class="plabel bd">Coolex - DX</td><td class="pval bd c">' + money(bd('coolex').amount) + '</td>' +
+        '<td class="gapc"></td>' +
+        '<td class="plabel bd">MIDEA - VRF</td><td class="pval bd c">' + money(bd('midea_vrf').amount) + '</td>' +
+        '<td class="gapc"></td><td colspan="5"></td>' +
+      '</tr>' +
+      '<tr class="sp"><td colspan="11"></td></tr>' +
+      '<tr>' +
+        '<td colspan="3"></td>' +
+        '<td class="orange bd c" colspan="2">VO Total Price</td>' +
+        '<td class="gapc"></td>' +
+        '<td class="orange bd c" colspan="2">' + money(r.total) + '</td>' +
+        '<td colspan="3"></td>' +
+      '</tr>' +
+      '<tr class="sp2"><td colspan="11"></td></tr>' +
+
+      '<tr>' +
+        '<td colspan="3"></td>' +
+        '<td class="cur bd">د.ك</td>' +
+        '<td class="kdbox bd c">' + money(r.total) + '</td>' +
+        '<td class="gapc"></td>' +
+        '<td class="arabic-total" colspan="5">اجمالي المبلغ الخاص بالتغيير يكون ( اضافة / خصم ) مبلغ وقدره</td>' +
+      '</tr>' +
+      '<tr>' +
+        '<td></td><td class="words">(</td>' +
+        '<td class="words" colspan="7" dir="rtl">' + esc(core.arAmount(r.total)) + '</td>' +
+        '<td class="words" colspan="2" dir="rtl">فقط )</td>' +
+      '</tr>' +
+
+      '<tr class="sign"><td></td><td class="signline" colspan="8"></td><td class="signlab" colspan="2">اسم المالك :</td></tr>' +
+      '<tr class="sign"><td></td><td class="signline" colspan="8"></td><td class="signlab" colspan="2">التوقيع :</td></tr>' +
+      '<tr class="sign"><td></td><td class="signline" colspan="8"></td><td class="signlab" colspan="2">التاريخ :</td></tr>' +
+      '<tr class="sp"><td colspan="11"></td></tr>' +
+      '<tr class="sign"><td></td><td class="signline" colspan="3"></td><td class="signlab">التوقيع :</td>' +
+        '<td colspan="4"></td><td class="signlab" colspan="2">أسم المهندس :</td></tr>' +
+      '</table>' +
       '</div>';
+
     $('#doc').innerHTML = html;
   }
 
